@@ -13,6 +13,10 @@
 *Добавьте в класс метод* **print** для вывода размеров коробки.
 
 *Проверьте работу методов.*
+<img width="884" height="177" alt="image" src="https://github.com/user-attachments/assets/627e5bc2-678d-474a-8041-f89fe608993d" />
+
+<img width="538" height="650" alt="image" src="https://github.com/user-attachments/assets/425b2899-7b3a-4286-8dcd-dee3a2f96006" />
+
 
 ### Задание 2 **(2)**
 
@@ -25,6 +29,13 @@
 
 *Проверьте работу методов.*
 
+<img width="763" height="427" alt="image" src="https://github.com/user-attachments/assets/cd31ff40-15f4-4544-af1b-126d1cb7b4c9" />
+
+<img width="829" height="194" alt="image" src="https://github.com/user-attachments/assets/fa5ab1e2-2b4b-4088-82ca-71bd064a54c7" />
+
+
+
+
 ### Задание 3 **(2)**
 
 *Создайте по два объекта классов* **box** и **extbox** *на стеке и в куче. Выведите адреса 
@@ -32,6 +43,9 @@
 *Найдите размер объектов. Нарисуйте расположение полей объектов в памяти.*
 
 *В отчет запишите выводы.*
+
+<img width="829" height="369" alt="image" src="https://github.com/user-attachments/assets/6747076b-9f85-494f-9592-302e297b257b" />
+
 
 ### Задание 4 **(2)**
 
@@ -44,6 +58,14 @@ box *y = new extbox(10, 6, 3, 1);
 *Как компилятор определяет из какого класса следует вызвать метод?*
 
 *В отчет запишите выводы.*
+
+<img width="962" height="312" alt="image" src="https://github.com/user-attachments/assets/7d7ffef9-957a-4724-a6e8-a965d34bca8d" />
+
+Для `a` вызывался метод `valume` из класса `box`, для `b` вызывался метод `valume` из класса `extbox`, для `x` вызывался метод `valume` из класса `box`, для `y` вызывался метод `valume` из класса `box`.
+
+Класс для выбора метода определяется исходя из типа создаваемой переменной. 
+
+С++ в момент трансляции видит только тип переменной, а значение - нет
 
 ### Задание 5 **(2)**
 
